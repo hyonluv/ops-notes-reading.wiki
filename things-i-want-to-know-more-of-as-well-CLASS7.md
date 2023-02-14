@@ -102,3 +102,20 @@ How-to: [PowerShell Operators ](https://ss64.com/ps/syntax-operators.html)- Adva
 [New-Variable](https://ss64.com/ps/new-variable.html) - Create a new variable.
 [Remove-Variable](https://ss64.com/ps/remove-variable.html) - Remove a variable and its value
 [Set-Variable](https://ss64.com/ps/set-variable.html) - Set a variable and a value.
+
+
+sAVE THSIUS AS  A PSI FLE
+
+Configuration MyDscConfiguration {
+    Node "TEST-PC1" {
+        WindowsFeature MyFeatureInstance {
+            Ensure = 'Present'
+            Name = 'RSAT'
+        }
+        WindowsFeature My2ndFeatureInstance {
+            Ensure = 'Present'
+            Name = 'Bitlocker'
+        }
+    }
+}
+MyDscConfiguration
